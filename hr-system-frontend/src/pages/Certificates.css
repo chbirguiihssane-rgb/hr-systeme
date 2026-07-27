@@ -1,0 +1,479 @@
+.certificates-container {
+  padding: 20px;
+}
+
+.certificate-card {
+  background: white;
+  border-radius: 15px;
+  border: none;
+  border-left: 4px solid transparent;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.certificate-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15) !important;
+}
+
+.certificate-card-body {
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.certificate-card .badge.bg-warning {
+  background: #ffc107 !important;
+}
+
+.certificate-card .badge.bg-success {
+  background: #28a745 !important;
+}
+
+.certificate-card .badge.bg-danger {
+  background: #dc3545 !important;
+}
+
+.certificate-icon {
+  font-size: 2.5rem;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(102, 126, 234, 0.3);
+}
+
+.certificate-type {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.certificate-info {
+  font-size: 0.95rem;
+  color: #555;
+  flex-grow: 1;
+}
+
+.certificate-info strong {
+  color: #333;
+}
+
+.certificate-actions {
+  margin-top: auto;
+  padding-top: 15px;
+  border-top: 1px solid #eee;
+}
+
+.certificate-actions .btn-outline-primary {
+  border-color: #667eea;
+  color: #667eea;
+}
+
+.certificate-actions .btn-outline-primary:hover {
+  background: #667eea;
+  color: white;
+}
+
+.delete-icon {
+  font-size: 3rem;
+}
+
+@media (max-width: 768px) {
+  .certificates-container {
+    padding: 10px;
+  }
+}
+
+.certificates-container h2 {
+  color: #6f42c1;
+  font-weight: 600;
+  margin-bottom: 20px;
+}
+
+.table-card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.table {
+  margin-bottom: 0;
+}
+
+.table thead th {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border: none;
+  font-weight: 500;
+  padding: 15px;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.5px;
+}
+
+.table thead th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+.table thead th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+.table tbody tr {
+  transition: all 0.2s;
+}
+
+.table tbody tr:hover {
+  background-color: #f8f9fa;
+  transform: scale(1.01);
+}
+
+.table tbody td {
+  padding: 15px;
+  vertical-align: middle;
+  border-bottom: 1px solid #e9ecef;
+}
+
+.employee-name {
+  font-weight: 600;
+  color: #2c3e50;
+}
+
+.certificate-type-badge {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 5px 15px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  display: inline-block;
+}
+
+.purpose-cell {
+  color: #6c757d;
+  font-size: 0.9rem;
+  max-width: 250px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Status Badges */
+.badge {
+  padding: 6px 12px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.badge:hover {
+  transform: scale(1.05);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+/* Modal Styles */
+.modal-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  border-radius: 8px 8px 0 0;
+}
+
+.modal-header .btn-close {
+  filter: brightness(0) invert(1);
+}
+
+.modal-title {
+  font-weight: 600;
+}
+
+/* Button Styles */
+.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  border: none;
+  padding: 8px 20px;
+  font-weight: 500;
+  transition: all 0.3s;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(111, 66, 193, 0.3);
+}
+
+.btn-outline-info {
+  border-color: #17a2b8;
+  color: #17a2b8;
+}
+
+.btn-outline-info:hover {
+  background-color: #17a2b8;
+  color: white;
+}
+
+.btn-outline-danger {
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.btn-outline-danger:hover {
+  background-color: #dc3545;
+  color: white;
+}
+
+/* Action Buttons */
+.action-btn {
+  font-size: 1.2rem;
+  padding: 6px 12px;
+  border-width: 2px;
+  transition: all 0.3s;
+}
+
+.action-btn:hover {
+  transform: scale(1.15);
+}
+
+/* Form Styles */
+.form-control:focus,
+.form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 0 0.2rem rgba(102, 126, 234, 0.25);
+}
+
+.form-label {
+  font-weight: 500;
+  color: #495057;
+  margin-bottom: 8px;
+}
+
+/* Delete Modal Styles */
+.delete-icon {
+  font-size: 4rem;
+  animation: shake 0.5s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-10px); }
+  75% { transform: translateX(10px); }
+}
+
+.modal-footer .btn-danger {
+  background-color: #dc3545;
+  border: none;
+}
+
+.modal-footer .btn-danger:hover {
+  background-color: #c82333;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .table-card {
+    overflow-x: auto;
+  }
+  
+  .purpose-cell {
+    max-width: 150px;
+  }
+}
+
+/* ===== CERT CARDS NEW STYLE ===== */
+.cert-card {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cert-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.07); }
+
+.cert-card-top {
+  padding: 14px 16px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #f8fafc;
+  border-bottom: 1px solid #f0f0f0;
+}
+.cert-type-icon { font-size: 20px; }
+
+.cert-card-body { padding: 14px 16px; display: flex; flex-direction: column; gap: 6px; }
+.cert-type { font-size: 14px; font-weight: 700; color: #1a1a4e; }
+.cert-emp { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: #555; }
+.cert-date { display: flex; align-items: center; gap: 6px; font-size: 12px; color: #888; }
+.cert-purpose { font-size: 12px; color: #aaa; font-style: italic; }
+
+.cert-card-footer {
+  padding: 10px 16px;
+  border-top: 1px solid #f0f0f0;
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+/* ===== CERT CARD NEW LAYOUT (photo + infos) ===== */
+.cert-card-new {
+  background: #fff;
+  border-radius: 14px;
+  border: 1px solid #f0f0f0;
+  display: flex;
+  flex-direction: row;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.cert-card-new:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+.cert-card-photo {
+  width: 110px;
+  min-height: 130px;
+  flex-shrink: 0;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-right: 1px solid #f0f0f0;
+}
+.cert-photo-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  min-height: 130px;
+}
+.cert-photo-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  min-height: 130px;
+  background: #f0f4f8;
+}
+
+.cert-card-info {
+  flex: 1;
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.cert-card-type {
+  font-size: 14px;
+  font-weight: 700;
+  color: #1a1a4e;
+}
+.cert-card-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: #555;
+}
+.cert-card-days {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 10px;
+  background: #eff6ff;
+  color: #3b82f6;
+  border-radius: 20px;
+  font-size: 11.5px;
+  font-weight: 600;
+  width: fit-content;
+}
+.cert-card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+  padding-top: 8px;
+}
+
+/* ===== CERT CARD — style département ===== */
+.cert-card-new {
+  background: #fff;
+  border-radius: 16px;
+  border: 1px solid #f0f0f0;
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.2s, box-shadow 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+.cert-card-new:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(0,0,0,0.08); }
+
+.cert-card-top-new {
+  background: #dbeafe;
+  padding: 14px 16px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  min-height: 100px;
+  position: relative;
+}
+
+.cert-card-icon-wrap {
+  width: 52px;
+  height: 52px;
+  background: #fff;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.07);
+  flex-shrink: 0;
+}
+
+.cert-card-badge-days {
+  background: #fff;
+  color: #1a1a4e;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 12px;
+  border-radius: 20px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.08);
+}
+
+.cert-card-body-new {
+  padding: 14px 16px 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  flex: 1;
+}
+
+.cert-card-title-new {
+  font-size: 15px;
+  font-weight: 800;
+  color: #1a1a4e;
+}
+
+.cert-card-sub-new {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12.5px;
+  color: #888;
+}
+
+.cert-card-footer-new {
+  padding: 10px 16px 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-top: 1px solid #f5f5f5;
+}
+
+/* ===== GRILLE CERTIFICATS ===== */
+.cert-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 16px;
+}

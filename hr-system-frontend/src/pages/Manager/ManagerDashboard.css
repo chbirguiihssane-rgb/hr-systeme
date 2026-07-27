@@ -1,0 +1,9 @@
+﻿.mgr-gauges-4 {
+  grid-template-columns: repeat(4, 1fr) !important;
+}
+@media (max-width: 1100px) {
+  .mgr-gauges-4 { grid-template-columns: repeat(2, 1fr) !important; }
+}
+@media (max-width: 560px) {
+  .mgr-gauges-4 { grid-template-columns: 1fr !important; }
+}

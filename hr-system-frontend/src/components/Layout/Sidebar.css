@@ -1,0 +1,171 @@
+/* ===== ADMIN TOPNAV ===== */
+.admin-topnav {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  height: 62px;
+  background: #fff;
+  border-bottom: 1px solid #f0f0f0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  display: flex;
+  align-items: center;
+  padding: 0 28px;
+  z-index: 1100;
+  gap: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Logo */
+.nav-logo-wrap {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  margin-right: 36px;
+  flex-shrink: 0;
+  text-decoration: none;
+}
+.nav-logo-icon { color: #e8533a; font-size: 22px; line-height: 1; }
+.nav-logo-text { color: #1a1a4e; font-size: 17px; font-weight: 800; letter-spacing: 0.3px; }
+
+/* Nav links */
+.nav-links-wrap {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  flex: 1;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.nav-links-wrap::-webkit-scrollbar { display: none; }
+
+.nav-link {
+  color: #666;
+  padding: 7px 13px;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 500;
+  transition: all 0.18s;
+  white-space: nowrap;
+  position: relative;
+}
+.nav-link svg { width: 15px; height: 15px; flex-shrink: 0; }
+.nav-link:hover { background: #f5f6fa; color: #1a1a4e; }
+.nav-link.active { color: #e8533a; background: rgba(232,83,58,0.08); font-weight: 700; }
+.nav-link.active svg { color: #e8533a; }
+
+.nav-badge {
+  background: #e8533a;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  padding: 1px 6px;
+  border-radius: 10px;
+  min-width: 17px;
+  text-align: center;
+}
+
+/* Right actions */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 16px;
+  flex-shrink: 0;
+}
+
+.nav-icon-btn {
+  width: 36px; height: 36px;
+  border-radius: 8px;
+  background: none;
+  border: none;
+  color: #666;
+  cursor: pointer;
+  display: flex; align-items: center; justify-content: center;
+  transition: all 0.18s;
+  position: relative;
+  text-decoration: none;
+}
+.nav-icon-btn svg { width: 18px; height: 18px; }
+.nav-icon-btn:hover { background: #f5f6fa; color: #1a1a4e; }
+.nav-icon-btn.active { color: #e8533a; background: rgba(232,83,58,0.08); }
+
+.nav-notif-dot {
+  position: absolute;
+  top: 6px; right: 6px;
+  width: 8px; height: 8px;
+  background: #e8533a;
+  border-radius: 50%;
+  border: 2px solid #fff;
+}
+
+.nav-divider {
+  width: 1px; height: 28px;
+  background: #e8e8e8;
+  margin: 0 8px;
+}
+
+/* Profile button */
+.nav-profile-btn {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  background: #f5f6fa;
+  border: none;
+  border-radius: 10px;
+  padding: 5px 12px 5px 5px;
+  cursor: pointer;
+  transition: background 0.18s;
+  text-decoration: none;
+}
+.nav-profile-btn:hover { background: #eee; }
+
+.nav-avatar {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: #e8533a;
+  color: #fff;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 13px; font-weight: 700;
+  flex-shrink: 0;
+}
+.nav-profile-name {
+  color: #1a1a4e;
+  font-size: 13px;
+  font-weight: 600;
+  max-width: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.nav-logout-btn {
+  background: rgba(232,83,58,0.08);
+  border: none;
+  color: #e8533a;
+  padding: 7px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 12.5px;
+  font-weight: 600;
+  transition: all 0.18s;
+  display: flex; align-items: center; gap: 5px;
+}
+.nav-logout-btn svg { width: 14px; height: 14px; }
+.nav-logout-btn:hover { background: rgba(232,83,58,0.18); color: #d4432b; }
+
+/* Sidebar legacy — keep for compatibility */
+.sidebar { display: none; }
+
+@media (max-width: 1100px) {
+  .nav-link span.nav-label { display: none; }
+  .nav-link { padding: 7px 10px; }
+}
+@media (max-width: 768px) {
+  .admin-topnav { padding: 0 14px; }
+  .nav-logo-text { display: none; }
+  .nav-profile-name { display: none; }
+}
